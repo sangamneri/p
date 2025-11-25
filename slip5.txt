@@ -1,0 +1,19 @@
+slip5
+
+
+object simpleset
+{
+    def main(args: Array[String]): Unit=
+    {
+        val set1 = Set("apple","banana","orange")
+        val set2 = Set("apple","banana","kiwi")
+        
+        val common_set = set1.intersect(set2)
+        
+        val result = set1--common_set ++ set2--common_set
+        println(set1)
+        println(set2)
+        println(common_set)
+        println("sets after removing common string"+result)
+    }
+}

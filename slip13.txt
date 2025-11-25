@@ -1,0 +1,29 @@
+slip13
+
+
+object simpleset
+{
+    def main(args: Array[String]): Unit=
+    {
+        val set1 = Set(1,2,3,4)
+        println("first set:"+set1)
+        
+        val set2 = Set(50,9,6,7)
+        println("second set:"+set2)
+        
+        val mergedset = set1 ++ set2
+        println("merged set:"+mergedset)
+        
+        val sum = mergedset.sum
+        println("sum:"+sum)
+        
+        val product = mergedset.product
+        println("product:"+product)
+        
+        val large = mergedset.max
+        println("largest:"+large)
+        
+        val small = mergedset.min
+        println("smallest:"+small)
+    }
+}

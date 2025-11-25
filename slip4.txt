@@ -1,0 +1,30 @@
+slip4
+
+object SimpleTranspose {
+  def main(args: Array[String]): Unit = {
+
+    val matrix = Array(
+      Array(1, 2, 3),
+      Array(4, 5, 6)
+    )
+    
+    val row = matrix.length
+    val col = matrix(0).length
+    
+    val trans = Array.ofDim[Int](col, row)
+
+    for(i <- 0 until row) 
+    {
+    for(j <- 0 until col)
+    {
+      trans(j)(i) = matrix(i)(j)
+    }
+    }
+    
+    println("Transpose:")
+    for(row <- trans)
+    {
+      println(row.mkString(" "))
+    }
+  }
+}

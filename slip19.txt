@@ -1,0 +1,22 @@
+slip19
+
+object liststyles
+{
+    def main(args: Array[String]): Unit=
+    {
+        val list1 = List(1,2,3,4,5)
+        println("list in list style:"+list1)
+        
+        val list2 = 1::2::3::4::5::Nil
+        println("list in java style:"+list2)
+        
+        val list3 = List.fill(4)(6)
+        println("list using fill:"+list3)
+        
+        val list4 = List.range(1,6)
+        println("list using range:"+list4)
+        
+        val list5 = List.tabulate(9)(i => i*i)
+        println("list using tabulate:"+list5)
+    }
+}

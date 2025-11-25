@@ -1,0 +1,22 @@
+slip9
+
+object mappp
+{
+    def main(args: Array[String]): Unit=
+    {
+        val students = Map(
+            
+            "adesh"->44,
+            "pranav"->84,
+            "sahil"->79,
+            "mustakim"->33,
+            "sarthak"->10
+            
+            )
+            
+        val stud = students.maxBy(_._2)
+        println("the details of student having maximum marks")
+        println("name:"+stud._1)
+        println("marks:"+stud._2)
+    }
+}

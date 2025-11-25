@@ -1,0 +1,15 @@
+slip20
+object CubeList {
+  def main(args: Array[String]): Unit = {
+
+   val list1 = (1 to 20).toList
+   
+   val list2 = list1.filter(n => {
+   val c= math.cbrt(n).round
+   c*c*c == n
+   })
+   
+   
+   println("cube:"+list2)
+  }
+}

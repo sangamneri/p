@@ -1,0 +1,19 @@
+slip8
+
+
+object string
+{
+    def main(args: Array[String]): Unit=
+    {
+        val string = Array("apple","banana","orange","grapes")
+        
+        println("enter the strin to search:")
+        val str = scala.io.StdIn.readLine()
+        
+        for(n <- string)
+        {
+            if(n.contains(str))
+            println("the searched string is:"+n)
+        }
+    }
+}

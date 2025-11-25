@@ -1,0 +1,22 @@
+slip1
+object SimpleMapExample {
+  def main(args: Array[String]): Unit = {
+
+    val empDept = Map(
+      "Mr. Joshi" -> "IT",
+      "Mr. Patil" -> "HR",
+      "Mr. Shah"  -> "IT",
+      "Mr. Pawar" -> "IT"
+    )
+
+    val dept = empDept("Mr. Joshi")
+
+    println("Employees in same department as Mr. Joshi:")
+
+    for ((name, d) <- empDept) {
+      if (d == dept) {
+        println(name + " -> " + d)
+      }
+    }
+  }
+}

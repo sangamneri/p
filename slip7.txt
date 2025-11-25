@@ -1,0 +1,21 @@
+slip7
+
+object divisible
+{
+    def main(args: Array[String]): Unit=
+    {
+        val list = (1 to 50).toList
+        println("the og list is:"+list)
+        
+        val list2 = list.filter(_%3==0)
+        println("the list two:"+list2)
+        
+        var list3 = List[Int]()
+        for(n <- list)
+        {
+            if(n%3==0)
+            list3 = list3 :+ n
+        }
+        println("the list three:"+list3)
+    }
+}

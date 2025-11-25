@@ -1,0 +1,28 @@
+slip11
+
+
+object ReverseCaseString 
+{
+  def main(args: Array[String]): Unit = 
+  {
+
+    print("Enter first string: ")
+    val s1 = scala.io.StdIn.readLine()
+
+    print("Enter second string: ")
+    val s2 = scala.io.StdIn.readLine()
+
+    // Make reverse case of s2
+    var rev = ""
+    for (c <- s2)
+    {
+      if (c.isLower) rev += c.toUpper
+      else rev += c.toLower
+    }
+
+    // Replace occurrences
+    val result = s1.replace(s2, rev)
+
+    println("Resultant string: " + result)
+  }
+}

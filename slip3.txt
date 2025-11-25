@@ -1,0 +1,72 @@
+slip3// Write a program to calculate transpose of a matrix
+object SimpleTranspose {
+  def main(args: Array[String]): Unit = {
+
+    val matrix = Array(
+      Array(1, 2, 3),
+      Array(4, 5, 6)
+    )
+    
+    val row = matrix.length
+    val col = matrix(0).length
+    
+    val trans = Array.ofDim[Int](col, row)
+
+    for(i <- 0 until row) 
+    {
+    for(j <- 0 until col)
+    {
+      trans(j)(i) = matrix(i)(j)
+    }
+    }
+    
+    println("Transpose:")
+    for(row <- trans)
+    {
+      println(row.mkString(" "))
+    }
+  }
+}
+
+abstract class Order(val Id:Int,val Description:String)
+{
+    def showDetails(): Unit
+}
+
+class PurchaseOrder(Id:Int,Description:String,val Supplier:String)
+extends Order(Id,Description)
+{
+    def showDetails(): Unit=
+    {
+        println(s"id:$Id")
+        println(s"desc:$Description")
+        println(s"supp:$Supplier")
+    }
+}
+
+class SalesOrder(Id:Int,Description:String,val Customer:String)
+extends Order(Id,Description)
+{
+    def showDetails(): Unit=
+    {
+        println(s"id:$Id")
+        println(s"dsec:$Description")
+        println(s"cust:$Customer")
+    }
+}
+
+object simpleorder
+{
+    def main(args: Array[String]): Unit=
+    {
+        val PurchaseOrder = new PurchaseOrder(101,"qwertyui","cvbnm")
+        
+        val SalesOrder = new SalesOrder(102,"sdfghjkl","zxcvbnm")
+        PurchaseOrder.showDetails()
+        
+        println("-----------------------")
+        
+        SalesOrder.showDetails()
+        
+    }
+}

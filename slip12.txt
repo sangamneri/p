@@ -1,0 +1,45 @@
+slip12
+
+object multiplication
+{
+    def main(args: Array[String]): Unit=
+    {
+        val a = Array(
+            Array(10,2),
+            Array(8,90)
+            )
+            
+        val b = Array(
+            Array(4,5),
+            Array(7,9)
+            )
+            
+        val c = Array.ofDim[Int](2,2)
+        
+        for(i <- 0 until 2)
+        {
+            for(j <- 0 until 2)
+            {
+                c(i)(j)=0
+                for(k <- 0 until 2)
+                {
+                c(i)(j) += a(i)(k)*b(k)(j)
+                }
+            }
+        }
+        
+        println("resultant matrix:")
+        
+        for(i <- 0 until 2)
+        {
+            for(j <- 0 until 2)
+            {
+                print(c(i)(j)+" ")
+            }
+            println()
+        }
+        
+        val det = c(0)(0)*c(1)(1)-c(0)(1)*c(1)(0)
+        println("the determent is:"+det)
+    }
+}

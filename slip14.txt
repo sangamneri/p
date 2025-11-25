@@ -1,0 +1,61 @@
+slip14
+
+
+abstract class employee
+{
+    def computesal(): Double
+    def display(): Unit
+}
+
+class worker(val name:String,val hour:Double,val rate:Double)
+extends employee
+{
+    def computesal(): Double=hour*rate
+    def display(): Unit=
+    {
+        println("worker name:"+name)
+        println("salary:"+computesal())
+    }
+}
+
+class manager(val name:String,val basic:Double,val incentive:Double)
+extends employee
+{
+    def computesal(): Double=basic+incentive
+    def display(): Unit=
+    {
+        println("manager name:"+name)
+        println("salary:"+computesal())
+    }
+}
+
+
+object asd
+{
+    def main(args: Array[String]): Unit=
+    {
+        val w1 = new worker("adesh",2,10)
+        val w2 = new worker("sahil",3,10)
+        val w3 = new worker("mustakim",4,10)
+        val w4 = new worker("pranav",5,10)
+        val w5 = new worker("sarthak",6,10)
+        
+        val m1 = new manager("om",200,10)
+        val m2 = new manager("aniket",300,10)
+        val m3 = new manager("onkar",400,10)
+        val m4 = new manager("rushi",500,10)
+        val m5 = new manager("sahill",600,10)
+        
+        w1.display()
+        w2.display()
+        w3.display()
+        w4.display()
+        w5.display()
+        
+        m1.display()
+        m2.display()
+        m3.display()
+        m4.display()
+        m5.display()
+    }
+}

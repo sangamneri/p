@@ -1,0 +1,13 @@
+slip16
+
+
+object perfectsquare
+{
+    def main(args: Array[String]): Unit=
+    {
+        val list1 = (1 to 100).toList
+        
+        val list2 = list1.filter(n => math.sqrt(n)%1 == 0)
+        println("the perfect square from list:"+list2)
+    }
+}

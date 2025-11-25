@@ -1,0 +1,25 @@
+slip6
+
+object SimpleStringProgram {
+  def main(args: Array[String]): Unit = {
+
+    print("Enter a character: ")
+    val ch = scala.io.StdIn.readChar()
+
+    print("Enter a string: ")
+    val str = scala.io.StdIn.readLine()
+
+    val first = str.indexOf(ch)
+    var temp = str
+    if (first != -1)
+      temp = temp.substring(0, first) + temp.substring(first + 1)
+
+    val last = temp.lastIndexOf(ch)
+    if (last != -1)
+      temp = temp.substring(0, last) + temp.substring(last + 1)
+
+    val result = temp.map(c => if (c.isLower) c.toUpper else c.toLower)
+
+    println("Result: " + result)
+  }
+}

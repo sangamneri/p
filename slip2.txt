@@ -1,0 +1,40 @@
+slip2
+
+object PrimeAvgSimple {
+  def main(args: Array[String]): Unit = {
+
+    println("Enter n1:")
+    val n1 = scala.io.StdIn.readInt()
+
+    println("Enter n2:")
+    val n2 = scala.io.StdIn.readInt()
+
+    var sum = 0
+    var count = 0
+
+    for(i <- n1 to n2) 
+    {
+      var prime = true
+
+      if(i <= 1)
+        prime = false
+
+      for(j <- 2 until i) 
+      {
+        if(i % j == 0)
+          prime = false
+      }
+
+      if(prime) 
+      {
+        sum = sum + i
+        count = count + 1
+      }
+    }
+
+    if(count == 0)
+      println("No prime numbers.")
+    else
+      println("Average = " + (sum.toDouble / count))
+  }
+}
